@@ -1,3 +1,5 @@
+Este apartado documenta las ceremonias de Scrum, incluyendo planning, daily, review y retrospective de cada Sprint:
+
 ## Sprint 0 📅
 
 ### 🛠️ Planning

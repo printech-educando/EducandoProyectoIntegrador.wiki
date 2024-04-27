@@ -1,17 +1,67 @@
 ## Sprint 0 📅
 
 ### 🛠️ Planning
-- Fecha: [Fecha]
-- Objetivos: [Objetivos]
+
+**Fecha**: 22/04/2024
+
+**Objetivos**:
+- Revisar y analizar los requerimientos solicitados por el cliente.
+- Planificar las tareas que se llevarán a cabo durante el sprint.
+- Asignar roles y responsabilidades a los miembros del equipo.
+- Establecer los objetivos específicos del sprint.
+
+**Lo que se realizó**:
+
+- Analizamos los requerimientos del cliente para la aplicación web y móvil, incluyendo:
+        - Corroborar que el e-commerce esté funcionando correctamente y realizar mejoras según sea necesario.
+        - Mejorar la experiencia de registro, inicio de sesión y CRUD funcional para usuarios y productos.
+        - Aumentar la integración entre la aplicación web y móvil.
+    - Identificamos mejoras potenciales como:
+        - Mejorar la interfaz de perfil de usuario para permitir modificar datos personales.
+        - Mejorar la navegabilidad de la aplicación web con sesión abierta.
+        - Realizar una interfaz de foro para que los usuarios puedan compartir opiniones.
+        - Evaluar la posibilidad de agregar un boletín informativo.
+        - Incluir un banner y un QR en el pie de página que dirija a la aplicación móvil.
+    - Establecimos tareas relacionadas con la organización y gestión del proyecto:
+        - Definir los roles de los miembros del equipo Scrum y documentarlos en la Wiki.
+        - Evaluar y ajustar la estructura de la tienda para adecuarse a los nuevos requerimientos.
+        - Planificar las pruebas de funcionamiento y accesibilidad.
+        - Configurar el proyecto estilo kanban en GitHub.
+- Se discutieron los objetivos y prioridades del sprint.
+- Se identificaron posibles riesgos o impedimentos que podrían surgir durante el sprint.
+
+---
 
 ### 🗓️ Daily
-- Fecha: [Fecha]
-- Objetivos: [Objetivos]
+
+**Objetivos**:
+- Revisar el progreso de las tareas del sprint.
+- Identificar y abordar impedimentos o problemas que puedan surgir.
+- Coordinar y planificar el trabajo diario.
+
+**Lo que se realizó**:
+
+- **Fecha**: 23/04/2024
+    - Se discutió el progreso de las tareas en curso.
+
+---
 
 ### 📊 Review
-- Fecha: [Fecha]
-- Resultados: [Resultados]
+
+**Fecha**:
+
+**Objetivos**:
+- Presentar los resultados del sprint a los interesados.
+- Evaluar si se cumplieron los objetivos del sprint.
+- Recibir retroalimentación de los interesados.
+
+---
 
 ### 🔄 Retrospective
-- Fecha: [Fecha]
-- Plan de mejora: [Plan de mejora]
+
+**Fecha**: 
+
+**Objetivos**:
+- Reflexionar sobre el sprint que acaba de concluir.
+- Identificar aspectos que funcionaron bien y aspectos que deben mejorar.
+- Establecer un plan de mejora para futuros sprints.

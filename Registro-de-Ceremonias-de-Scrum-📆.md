@@ -1,17 +1,17 @@
-## Sprint 0 📆
+## Sprint 0 📅
 
-### Planning
+### 🛠️ Planning
 - Fecha: [Fecha]
 - Objetivos: [Objetivos]
 
-### Daily
+### 🗓️ Daily
 - Fecha: [Fecha]
 - Objetivos: [Objetivos]
 
-### Review
+### 📊 Review
 - Fecha: [Fecha]
 - Resultados: [Resultados]
 
-### Retrospective
+### 🔄 Retrospective
 - Fecha: [Fecha]
 - Plan de mejora: [Plan de mejora]

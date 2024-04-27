@@ -13,20 +13,20 @@
 **Lo que se realizó**:
 
 - Analizamos los requerimientos del cliente para la aplicación web y móvil, incluyendo:
-        - Corroborar que el e-commerce esté funcionando correctamente y realizar mejoras según sea necesario.
-        - Mejorar la experiencia de registro, inicio de sesión y CRUD funcional para usuarios y productos.
-        - Aumentar la integración entre la aplicación web y móvil.
-    - Identificamos mejoras potenciales como:
-        - Mejorar la interfaz de perfil de usuario para permitir modificar datos personales.
-        - Mejorar la navegabilidad de la aplicación web con sesión abierta.
-        - Realizar una interfaz de foro para que los usuarios puedan compartir opiniones.
-        - Evaluar la posibilidad de agregar un boletín informativo.
-        - Incluir un banner y un QR en el pie de página que dirija a la aplicación móvil.
-    - Establecimos tareas relacionadas con la organización y gestión del proyecto:
-        - Definir los roles de los miembros del equipo Scrum y documentarlos en la Wiki.
-        - Evaluar y ajustar la estructura de la tienda para adecuarse a los nuevos requerimientos.
-        - Planificar las pruebas de funcionamiento y accesibilidad.
-        - Configurar el proyecto estilo kanban en GitHub.
+    - Corroborar que el e-commerce esté funcionando correctamente y realizar mejoras según sea necesario.
+    - Mejorar la experiencia de registro, inicio de sesión y CRUD funcional para usuarios y productos.
+    - Aumentar la integración entre la aplicación web y móvil.
+- Identificamos mejoras potenciales como:
+    - Mejorar la interfaz de perfil de usuario para permitir modificar datos personales.
+    - Mejorar la navegabilidad de la aplicación web con sesión abierta.
+    - Realizar una interfaz de foro para que los usuarios puedan compartir opiniones.
+    - Evaluar la posibilidad de agregar un boletín informativo.
+    - Incluir un banner y un QR en el pie de página que dirija a la aplicación móvil.
+- Establecimos tareas relacionadas con la organización y gestión del proyecto:
+    - Definir los roles de los miembros del equipo Scrum y documentarlos en la Wiki.
+    - Evaluar y ajustar la estructura de la tienda para adecuarse a los nuevos requerimientos.
+    - Planificar las pruebas de funcionamiento y accesibilidad.
+    - Configurar el proyecto estilo kanban en GitHub.
 - Se discutieron los objetivos y prioridades del sprint.
 - Se identificaron posibles riesgos o impedimentos que podrían surgir durante el sprint.
 
@@ -42,7 +42,20 @@
 **Lo que se realizó**:
 
 - **Fecha**: 23/04/2024
-    - Se discutió el progreso de las tareas en curso.
+    - Se organizó el equipo.
+    - Se revisaron los objetivos establecidos durante la ceremonia de Planning.
+    - Se planteó que todo el equipo pudiera levantar los repositorios.
+
+- **Fecha**: 25/04/2024
+    - Se identificaron bloqueos y problemas técnicos con los repositorios.
+    - Se solucionaron errores relacionados con levantar el front y el back.
+    - Se resolvieron preguntas y se abordaron dudas sobre las próximas tareas.
+
+- **Fecha**: 26/04/2024
+    - Se empezaron a subir las historias de usuario para asignar tareas.
+    - Se comenzó a trabajar en la documentación del proyecto.
+    - Se discutieron las próximas tareas y prioridades para el equipo.
+    - Se resolvieron preguntas y se abordaron dudas sobre las próximas tareas.
 
 ---
 

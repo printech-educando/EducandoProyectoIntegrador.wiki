@@ -1,6 +1,10 @@
-## Registro de Ceremonias de Scrum 📆
+## Sprint 0 📆
 
 ### Planning
+- Fecha: [Fecha]
+- Objetivos: [Objetivos]
+
+### Daily
 - Fecha: [Fecha]
 - Objetivos: [Objetivos]
 

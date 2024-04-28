@@ -1,6 +1,8 @@
 Aquí encontrarás la documentación clave del proyecto Educando, incluyendo el documento IEEE830 y otros documentos de respaldo.
 
-- ** Enlaces para descargar la documentación
+> [!IMPORTANT] 
+  Enlaces para descargar la documentación
+
 
 - **Documento IEEE830**: [[Enlace al documento IEEE830](https://github.com/printech-educando/EducandoProyectoIntegrador/blob/main/Documentaci%C3%B3n/documento_ieee830-educando.docx)]
 

@@ -172,7 +172,7 @@ Este apartado documenta las ceremonias de Scrum, incluyendo planning, daily, rev
 
 ### 🛠️ Planning
 
-**Fecha**: 02/05/2024
+**Fecha**: 03/06/2024
 
 **Objetivos**:
 - Revisar y analizar los requerimientos solicitados por el cliente.

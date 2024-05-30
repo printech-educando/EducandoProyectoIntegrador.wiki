@@ -166,3 +166,88 @@ Este apartado documenta las ceremonias de Scrum, incluyendo planning, daily, rev
 - Identificar aspectos que funcionaron bien y aspectos que deben mejorar.
 - Establecer un plan de mejora para futuros sprints.
 
+## Sprint 2 📅
+
+
+
+### 🛠️ Planning
+
+**Fecha**: 02/05/2024
+
+**Objetivos**:
+- Revisar y analizar los requerimientos solicitados por el cliente.
+- Planificar las tareas que se llevarán a cabo durante el sprint.
+- Asignar roles y responsabilidades a los miembros del equipo.
+- Establecer los objetivos específicos del sprint.
+
+**Lo que se realizó**:
+
+- Analizamos los requerimientos del cliente para la aplicación móvil,
+ incluyendo:
+   
+    - Mejorar la experiencia de registro, inicio de sesión y CRUD funcional para usuarios 
+    - Aumentar la integración entre la aplicación web y móvil.
+- Identificamos mejoras potenciales como:
+    - Se mejora la navegabilidad de la aplicación móvil con sesión abierta.
+    - Se realiza una interfaz de Recordatorios, para facilitar la funcionalidad de los usuarios
+    - Se agrega iconos a redes sociales.
+    - Se Incluye un icono a whatsapp.
+    - Se Incluye logo de inicio.
+
+
+- Establecimos tareas relacionadas con la organización y gestión del proyecto:
+    - Se definen los roles de los miembros del equipo Scrum y documentarlos en la Wiki.
+    - Se ajusta la estructura de la tienda para adecuarse a los nuevos requerimientos.
+    - Se realizan  pruebas de funcionamiento y accesibilidad.
+    - Se configura el proyecto estilo kanban en GitHub.
+- Se discuten los objetivos y prioridades del sprint.
+- Se identifican posibles riesgos o impedimentos que podrían surgir durante el sprint.
+
+---
+
+### 🗓️ Daily
+
+**Objetivos**:
+- Revisar el progreso de las tareas del sprint.
+- Identificar y abordar impedimentos o problemas que puedan surgir.
+- Coordinar y planificar el trabajo diario.
+
+**Lo que se realizó**:
+
+- **Fecha**: 21/05/2024
+    - Se organizó el equipo.
+    - Se revisaron los objetivos establecidos durante la ceremonia de Planning.
+    - Se realiza división de tareas
+
+- **Fecha**: 25/05/2024
+   
+    - Se realiza lluvia de ideas.
+    - Se resolvieron preguntas y se abordaron dudas sobre las próximas tareas y avances.
+
+- **Fecha**: 31/05/2024
+    - Actualización de las historias de usuario para asignar tareas.
+    - Se sube documentación del proyecto.
+    
+
+---
+
+### 📊 Review
+
+**Fecha**:
+
+**Objetivos**:
+- Presentar los resultados del sprint a los interesados.
+- Evaluar si se cumplieron los objetivos del sprint.
+- Recibir retroalimentación de los interesados.
+
+---
+
+### 🔄 Retrospective
+
+**Fecha**: 
+
+**Objetivos**:
+- Reflexionar sobre el sprint que acaba de concluir.
+- Identificar aspectos que funcionaron bien y aspectos que deben mejorar.
+- Establecer un plan de mejora para futuros sprints.
+

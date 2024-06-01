@@ -4,7 +4,7 @@ Bienvenidos a la Wiki de Printech, la empresa detrás del proyecto Educando.
 
 ### 🌟 Sobre Printech
 
-Printech es una empresa dedicada a ofrecer soluciones innovadoras de aprendizaje en línea. Nuestro proyecto Educando es una plataforma educativa que combina aplicaciones web y móviles para ofrecer una experiencia de aprendizaje integrada.
+Printech es una empresa dedicada a ofrecer soluciones innovadoras de aprendizaje en línea. Nuestro proyecto Educando es una plataforma educativa que combina una aplicación web y una aplicación móvil para ofrecer una experiencia de aprendizaje integrada.
 
 ### 👥 Integrantes del Equipo
 

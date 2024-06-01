@@ -1,8 +1,8 @@
 Este apartado documenta las ceremonias de Scrum, incluyendo planning, daily, review y retrospective de cada Sprint:
 
-## Sprint 0 📅
+# Sprint 0 📅
 
-### 🛠️ Planning
+## 🛠️ Planning
 
 **Fecha**: 22/04/2024
 
@@ -32,9 +32,9 @@ Este apartado documenta las ceremonias de Scrum, incluyendo planning, daily, rev
 - Se discutieron los objetivos y prioridades del sprint.
 - Se identificaron posibles riesgos o impedimentos que podrían surgir durante el sprint.
 
----
 
-### 🗓️ Daily
+
+## 🗓️ Daily
 
 **Objetivos**:
 - Revisar el progreso de las tareas del sprint.
@@ -59,20 +59,20 @@ Este apartado documenta las ceremonias de Scrum, incluyendo planning, daily, rev
     - Se discutieron las próximas tareas y prioridades para el equipo.
     - Se resolvieron preguntas y se abordaron dudas sobre las próximas tareas.
 
----
 
-### 📊 Review
 
-**Fecha**:
+## 📊 Review
+
+**Fecha**: 27/04/2024
 
 **Objetivos**:
 - Presentar los resultados del sprint a los interesados.
 - Evaluar si se cumplieron los objetivos del sprint.
 - Recibir retroalimentación de los interesados.
 
----
+Se hizo entrega del sprint vía foro.
 
-### 🔄 Retrospective
+## 🔄 Retrospective
 
 **Fecha**: 
 
@@ -81,13 +81,12 @@ Este apartado documenta las ceremonias de Scrum, incluyendo planning, daily, rev
 - Identificar aspectos que funcionaron bien y aspectos que deben mejorar.
 - Establecer un plan de mejora para futuros sprints.
 
+---
 
 
-## Sprint 1 📅
+# Sprint 1 📅
 
-
-
-### 🛠️ Planning
+## 🛠️ Planning
 
 **Fecha**: 02/05/2024
 
@@ -118,9 +117,9 @@ Este apartado documenta las ceremonias de Scrum, incluyendo planning, daily, rev
 - Se discuten los objetivos y prioridades del sprint.
 - Se identifican posibles riesgos o impedimentos que podrían surgir durante el sprint.
 
----
 
-### 🗓️ Daily
+
+## 🗓️ Daily
 
 **Objetivos**:
 - Revisar el progreso de las tareas del sprint.
@@ -144,9 +143,8 @@ Este apartado documenta las ceremonias de Scrum, incluyendo planning, daily, rev
     - Se sube documentación del proyecto.
     
 
----
 
-### 📊 Review
+## 📊 Review
 
 **Fecha**:
 
@@ -157,7 +155,7 @@ Este apartado documenta las ceremonias de Scrum, incluyendo planning, daily, rev
 
 ---
 
-### 🔄 Retrospective
+## 🔄 Retrospective
 
 **Fecha**: 
 
@@ -166,11 +164,12 @@ Este apartado documenta las ceremonias de Scrum, incluyendo planning, daily, rev
 - Identificar aspectos que funcionaron bien y aspectos que deben mejorar.
 - Establecer un plan de mejora para futuros sprints.
 
-## Sprint 2 📅
+---
+
+# Sprint 2 📅
 
 
-
-### 🛠️ Planning
+## 🛠️ Planning
 
 **Fecha**: 03/06/2024
 
@@ -203,9 +202,9 @@ Este apartado documenta las ceremonias de Scrum, incluyendo planning, daily, rev
 - Se discuten los objetivos y prioridades del sprint.
 - Se identifican posibles riesgos o impedimentos que podrían surgir durante el sprint.
 
----
 
-### 🗓️ Daily
+
+## 🗓️ Daily
 
 **Objetivos**:
 - Revisar el progreso de las tareas del sprint.
@@ -229,9 +228,9 @@ Este apartado documenta las ceremonias de Scrum, incluyendo planning, daily, rev
     - Se sube documentación del proyecto.
     
 
----
 
-### 📊 Review
+
+## 📊 Review
 
 **Fecha**:
 
@@ -240,9 +239,9 @@ Este apartado documenta las ceremonias de Scrum, incluyendo planning, daily, rev
 - Evaluar si se cumplieron los objetivos del sprint.
 - Recibir retroalimentación de los interesados.
 
----
 
-### 🔄 Retrospective
+
+## 🔄 Retrospective
 
 **Fecha**: 
 

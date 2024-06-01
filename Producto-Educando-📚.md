@@ -31,8 +31,8 @@ El enfoque actual para Educando se centra en integrar completamente la aplicaci�
 - Implementar opciones de personalización para los usuarios.
 
 **🌟 Nuevas funcionalidades**:
-- Añadir características como foros, boletines informativos, y chatbot de soporte técnico.
-- Implementar opciones de cambio de idioma.
+- Añadir características como foros y boletines informativos.
+- Implementar chatbot de soporte técnico.
 
 **🚀 Mejoras en la accesibilidad y usabilidad**:
 - Optimizar el rendimiento de ambas aplicaciones.

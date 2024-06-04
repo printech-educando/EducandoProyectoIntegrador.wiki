@@ -243,10 +243,13 @@ Se hizo entrega del sprint vía foro.
 
 ## 🔄 Retrospective
 
-**Fecha**: 
+**Fecha**: 03/06/2024
 
 **Objetivos**:
 - Reflexionar sobre el sprint que acaba de concluir.
 - Identificar aspectos que funcionaron bien y aspectos que deben mejorar.
 - Establecer un plan de mejora para futuros sprints.
 
+Acceso al Miro para ver Retro realizada: [Miro](https://miro.com/welcomeonboard/SlExZE5YUWdCT0RQQ0FVckhFUFNXRlFoemhWNHpFY1hCMXduVmRod2VsRUFXNWRKdldlZlFMd2tJVVZ4WkNKbnwzNDU4NzY0NTU5NjcwMTgwMTY4fDI=?share_link_id=437513879257)
+
+![retro-educando](https://github.com/printech-educando/EducandoProyectoIntegrador/assets/102261096/2183c4e0-e8c9-4bf0-922d-dc46d8a77db2)

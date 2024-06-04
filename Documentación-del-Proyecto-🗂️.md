@@ -7,13 +7,13 @@ Aquí encontrarás la documentación clave del proyecto Educando, incluyendo el 
 ## 📄  **Documento IEEE830** 
 El documento de Especificación de Requisitos de Software (ERS) detalla todos los requisitos funcionales y no funcionales de la plataforma "Educando".
 
-**Enlace de Documento**:  [Enlace al documento IEEE830](Documentación/documento_ieee830-educando.pdf)
+**Enlace de Documento**:  [Enlace al documento IEEE830](https://github.com/printech-educando/EducandoProyectoIntegrador/blob/main/Documentaci%C3%B3n/documento_ieee830-educando.pdf)
 
 
 ## 📄 **Informe unificado Educando**
 Este informe proporciona una visión integral del estado actual del proyecto "Educando", incluyendo avances, mejoras implementadas y pendientes, y una evaluación general de la plataforma.  
 
-**Enlace de Documento**: [Enlace al informe unificado](Documentación/informe-unificado-educando.docx)
+**Enlace de Documento**: [Enlace al informe unificado](https://github.com/printech-educando/EducandoProyectoIntegrador/blob/main/Documentaci%C3%B3n/informe-unificado-educando.docx)
 
 
 ## 📄 **Mapa de Sitio**
